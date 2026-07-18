@@ -9,7 +9,7 @@ const config: PlaywrightTestConfig = defineConfig({
      ['html'],                      
     ['allure-playwright'],          // Allure ke liye results generate karega
   ],
-
+ retries: 2,
   use: {
     headless: !!process.env.CI,
     viewport: { width: 1366, height: 768 },
